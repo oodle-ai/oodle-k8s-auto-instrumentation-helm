@@ -1,12 +1,40 @@
 ---
 apiVersion: v2
 name: oodle-k8s-auto-instrumentation
-description: A Helm chart for auto-instrumenting Kubernetes applications with eBPF.
+description: A Helm chart that instruments Kubernetes workloads and sends the data to Oodle. Oodle is observability built for agents.
 type: application
-version: 1.2.21
+version: 1.2.22
 appVersion: 2.5.19
+home: https://github.com/oodle-ai/oodle-k8s-auto-instrumentation-helm
 sources:
   - https://github.com/oodle-ai/oodle-k8s-auto-instrumentation-helm/tree/main/charts/k8s-auto-instrumentation
+icon: https://www.oodle.ai/img/logo_square.png
+maintainers:
+  - name: Oodle AI
+    email: support@oodle.ai
+    url: https://oodle.ai
+keywords:
+  - oodle
+  - observability
+  - kubernetes
+  - kubernetes-monitoring
+  - auto-instrumentation
+  - instrumentation
+  - apm
+  - service-graph
+  - opentelemetry
+  - beyla
+annotations:
+  artifacthub.io/category: monitoring-logging
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: Oodle
+      url: https://oodle.ai
+    - name: Setup guide
+      url: https://docs.oodle.ai/integrations/metrics/auto-instrumenter/
+    - name: support
+      url: https://github.com/oodle-ai/oodle-k8s-auto-instrumentation-helm/issues
+
 dependencies:
   - name: beyla
     version: 1.5.0

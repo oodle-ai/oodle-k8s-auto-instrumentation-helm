@@ -135,6 +135,7 @@ jobs:
           helm repo add opencost https://opencost.github.io/opencost-helm-chart
           helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
 
+          [ -f "${{ steps.parse-chart.outputs.chartpath }}/README.md" ] || cp README.md "${{ steps.parse-chart.outputs.chartpath }}/README.md"
           "${CR_TOOL_PATH}/cr" package "${{ steps.parse-chart.outputs.chartpath }}" --config "${CR_CONFIGFILE}" --package-path "${CR_PACKAGE_PATH}"
 
       - name: Make release on K8s Auto Instrumentation Helm
